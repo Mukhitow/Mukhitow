@@ -1,14 +1,18 @@
-# Dalil Mukhitov
+![Dalil Mukhitov, Microsoft Infrastructure Engineer](assets/profile-header.png)
 
-I’m a Microsoft infrastructure engineer. I work on Active Directory and manage Windows endpoints with Configuration Manager (SCCM).
+One day I’m moving a domain controller. On another I’m figuring out why an app installs by hand and fails under SCCM.
 
-- I migrate domain controllers and work on AD delegation, Group Policy, and DNS.
-- I package applications, maintain Windows deployment task sequences, and report on update compliance.
-- I write PowerShell tools for bulk changes in AD, deployment checks, and inventory exports.
+## What I work on
+
+**Active Directory.** Domain controller migrations, Group Policy, DNS, and delegating workstation administration.
+
+**Configuration Manager (SCCM).** Windows deployment, updates, and application packaging. For each package I write the install and uninstall commands and the rule SCCM uses to detect the installed app.
+
+**Internal tools.** I write PowerShell for bulk AD changes, inventory exports, and log collection. I build small web apps for IT support teams to look up inventory and compliance data.
 
 ## Public projects
 
-- [Home](https://github.com/Mukhitow/Home) is the source for my portfolio, with examples of SCCM automation, Windows deployment, and internal IT dashboards.
-- [MoneyFlow](https://github.com/Mukhitow/MoneyFlow) is a browser app for planning income and expenses.
+- [Portfolio source](https://github.com/Mukhitow/Home) covers my work on SCCM automation, Windows imaging, and internal IT dashboards.
+- [MoneyFlow](https://github.com/Mukhitow/MoneyFlow) is a personal finance planner that runs in the browser.
 
 [LinkedIn](https://www.linkedin.com/in/mukhitow/)
